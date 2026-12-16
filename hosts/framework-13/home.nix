@@ -22,7 +22,7 @@
         btop
         vial
         inkscape
-        krita
+        # krita
         pkgsRocm.blender
         lightburn
         plasma-panel-colorizer
@@ -33,6 +33,7 @@
         python3
         kdePackages.kdenlive
         # Game stuff
+        bs-manager
         prismlauncher
         exfatprogs
 

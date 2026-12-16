@@ -173,7 +173,7 @@
     environment.systemPackages = with pkgs; [
       iw
       android-tools
-      arduino-ide
+      # arduino-ide
       vscode-fhs
       platformio
       wget

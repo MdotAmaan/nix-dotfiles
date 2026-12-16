@@ -147,6 +147,7 @@
       # arduino.enable = true;
 
       nix.enable = true;
+      assembly.enable = true;
       # rust.enable = true;
       # markdown.enable = true;
       # bash.enable = true;
@@ -167,7 +168,7 @@
       # lua.enable = true;
       make.enable = true;
       # zig.enable = true;
-      # python.enable = true;
+      python.enable = true;
       # qml.enable = true;
       # xml.enable = true;
       yaml.enable = true;
